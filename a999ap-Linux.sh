@@ -474,7 +474,7 @@ A999PATCH()
             cd "$dir" || exit 1
 
             if [[ -x "./$(basename "$A999_FILE")" ]]; then
-                "./$(basename "$A999_FILE")"
+                sudo "./$(basename "$A999_FILE")"
                 exit $?
             else
                 printf '%sERROR: a999 is not executable.%s\n' "$ERROR" "$RESET"
